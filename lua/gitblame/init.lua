@@ -373,6 +373,7 @@ local function update_blame_text(blame_text)
     end
     local options = {
         id = 1,
+        hl_mode = "combine",
         virt_text = { { blame_text, vim.g.gitblame_highlight_group } },
         virt_text_win_col = virt_text_column,
     }
